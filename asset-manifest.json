@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/amita/static/css/main.63721acf.css",
+    "main.js": "/amita/static/js/main.73ef9e46.js",
+    "static/js/453.9ead6434.chunk.js": "/amita/static/js/453.9ead6434.chunk.js",
+    "index.html": "/amita/index.html",
+    "main.63721acf.css.map": "/amita/static/css/main.63721acf.css.map",
+    "main.73ef9e46.js.map": "/amita/static/js/main.73ef9e46.js.map",
+    "453.9ead6434.chunk.js.map": "/amita/static/js/453.9ead6434.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.63721acf.css",
+    "static/js/main.73ef9e46.js"
+  ]
+}
